@@ -43,6 +43,226 @@
   .btn{display:inline-block;background:#9333ea;color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px;font-weight:700;font-size:14px}
   .btn-blue{background:#0284c7}
 </style>
+<!-- BEGIN:SWISS_FUNNEL_STYLE -->
+<style id="sf-funnel-css">
+.sf-funnel-wrap {
+  max-width: 1120px;
+  margin: 40px auto 24px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+.sf-funnel-card {
+  position: relative;
+  background: #0a0d14;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 12px;
+  padding: 22px 24px;
+  color: #e2e8f0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: center;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+}
+.sf-funnel-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 20px;
+  right: 20px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--sf-accent, #38bdf8), transparent);
+  opacity: 0.7;
+}
+.sf-funnel-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sf-accent, #38bdf8);
+  margin: 0 0 8px 0;
+}
+.sf-funnel-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--sf-accent, #38bdf8);
+  display: inline-block;
+}
+.sf-funnel-title {
+  margin: 0 0 6px 0;
+  font-size: 17px;
+  line-height: 1.35;
+  font-weight: 600;
+  color: #f8fafc;
+  letter-spacing: -0.01em;
+}
+.sf-funnel-desc {
+  margin: 0 0 12px 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #94a3b8;
+  max-width: 68ch;
+}
+.sf-funnel-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.sf-funnel-spec {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  color: #cbd5e1;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 6px;
+  padding: 3px 8px;
+}
+.sf-funnel-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+.sf-funnel-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #09090b !important;
+  text-decoration: none !important;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  border: 1px solid #f8fafc;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+.sf-funnel-btn:hover {
+  background: #e2e8f0;
+  transform: translateY(-1px);
+}
+.sf-funnel-hub-link {
+  font-size: 12px;
+  color: #94a3b8 !important;
+  text-decoration: none !important;
+}
+.sf-funnel-hub-link:hover {
+  color: #e2e8f0 !important;
+  text-decoration: underline !important;
+}
+/* Hub 3-Column Swiss Grid Suite */
+.sf-suite-section {
+  margin: 28px 0 32px;
+  background: #0a0d14;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 14px;
+  padding: 24px;
+}
+.sf-suite-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 16px;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+}
+.sf-suite-kicker {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #94a3b8;
+}
+.sf-suite-title {
+  margin: 4px 0 0 0;
+  font-size: 19px;
+  font-weight: 600;
+  color: #f8fafc;
+  letter-spacing: -0.015em;
+}
+.sf-suite-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.sf-suite-item {
+  background: #0f1420;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 10px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  transition: border-color 0.15s ease;
+}
+.sf-suite-item:hover {
+  border-color: var(--sf-accent, #38bdf8);
+}
+.sf-suite-tag {
+  display: inline-block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  color: var(--sf-accent, #38bdf8);
+  background: var(--sf-accent-soft, rgba(56, 189, 248, 0.12));
+  border: 1px solid var(--sf-accent-border, rgba(56, 189, 248, 0.3));
+  border-radius: 5px;
+  padding: 2px 7px;
+  margin-bottom: 10px;
+}
+.sf-suite-item h3 {
+  margin: 0 0 6px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #f8fafc;
+}
+.sf-suite-item p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #94a3b8;
+}
+.sf-suite-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 12px;
+  border-radius: 7px;
+  background: rgba(248, 250, 252, 0.06);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  color: #f8fafc !important;
+  text-decoration: none !important;
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.sf-suite-link:hover {
+  background: #f8fafc;
+  color: #09090b !important;
+  border-color: #f8fafc;
+}
+@media (max-width: 820px) {
+  .sf-funnel-card {
+    grid-template-columns: 1fr;
+  }
+  .sf-funnel-actions {
+    align-items: flex-start;
+  }
+  .sf-suite-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+<!-- END:SWISS_FUNNEL_STYLE -->
 </head>
 <body>
   <p><a href="../index.html">← Back to 20-Tool Zero-Backend Developer Hub</a></p>
@@ -59,7 +279,6 @@
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
         <a href="../site_20_sql_to_drizzle_prisma_schema_generator/index.html" class="btn btn-blue">Launch Tool #20 (SQL → ORM) →</a>
-        <a href="https://payhip.com/b/Kid2E" target="_blank" rel="noopener" class="btn">🔥 Get Pro Toolkit ($19) ↗</a>
       </div>
     </div>
 
@@ -157,13 +376,22 @@ export const documentChunks = pgTable('document_chunks', {
       <li>Validate and auto-repair your downstream LLM extraction JSON Schemas across OpenAI, Gemini, and Anthropic Claude with <a href="../site_19_ai_structured_output_json_schema_validator/index.html">Tool #19: AI Structured Output &amp; Strict JSON Schema Validator</a>, while auditing monthly inference costs via <a href="../site_14_ai_agent_roi_burnrate_calculator/index.html">Tool #14: Enterprise AI Agent ROI &amp; Burn-Rate Calculator</a>.</li>
     </ol>
 
-    <div class="cta-banner">
-      <div>
-        <strong style="color:#f8fafc;font-size:16px;">🚀 Download the Complete Offline Solo-Founder AI &amp; SEO Pro Bundle</strong>
-        <div style="color:#cbd5e1;font-size:13.5px;margin-top:4px;">Includes production templates, MCP server starters, programmatic SEO blueprints, and zero-backend micro-tool source packs.</div>
-      </div>
-      <a href="https://payhip.com/b/Kid2E" target="_blank" rel="noopener" class="btn">Get Full Access on Payhip ($19) ↗</a>
+    <!-- BEGIN:SWISS_FUNNEL_CARD -->
+<aside class="sf-funnel-wrap" style="max-width:100%;padding:0;margin:28px 0 8px;" aria-label="Recommended local-first software" data-funnel-product="catalogcleanse">
+  <div class="sf-funnel-card" style="--sf-accent:#10b981;">
+    <div>
+      <div class="sf-funnel-eyebrow"><span class="sf-funnel-dot"></span>LOCAL-FIRST DATA UTILITY · E-COMMERCE & CSV</div>
+      <h2 class="sf-funnel-title">CatalogCleanse — Browser-Local Shopify & Matrixify CSV Preflight</h2>
+      <p class="sf-funnel-desc">Catch broken variant matrices, duplicate handles, UTF-8/BOM corruption, and silent column drops strictly inside your browser before importing to Shopify.</p>
+      <div class="sf-funnel-specs"><span class="sf-funnel-spec">Free Preflight Validator</span><span class="sf-funnel-spec">100% Browser-Local</span><span class="sf-funnel-spec">Matrixify Compatible</span></div>
     </div>
+    <div class="sf-funnel-actions">
+      <a class="sf-funnel-btn" href="https://catalogcleanse.com" target="_blank" rel="noopener noreferrer">Open CatalogCleanse ↗</a>
+      <a class="sf-funnel-hub-link" href="../index.html">← All 20 Free Browser Utilities</a>
+    </div>
+  </div>
+</aside>
+<!-- END:SWISS_FUNNEL_CARD -->
   </article>
 </body>
 </html>

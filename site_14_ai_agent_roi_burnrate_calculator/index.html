@@ -55,23 +55,230 @@
       "description": "Simulate multi-agent reasoning token costs across advanced LLMs vs subscription MRR margin thresholds."
     }
     </script>
+<!-- BEGIN:SWISS_FUNNEL_STYLE -->
+<style id="sf-funnel-css">
+.sf-funnel-wrap {
+  max-width: 1120px;
+  margin: 40px auto 24px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+.sf-funnel-card {
+  position: relative;
+  background: #0a0d14;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 12px;
+  padding: 22px 24px;
+  color: #e2e8f0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: center;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+}
+.sf-funnel-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 20px;
+  right: 20px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--sf-accent, #38bdf8), transparent);
+  opacity: 0.7;
+}
+.sf-funnel-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sf-accent, #38bdf8);
+  margin: 0 0 8px 0;
+}
+.sf-funnel-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--sf-accent, #38bdf8);
+  display: inline-block;
+}
+.sf-funnel-title {
+  margin: 0 0 6px 0;
+  font-size: 17px;
+  line-height: 1.35;
+  font-weight: 600;
+  color: #f8fafc;
+  letter-spacing: -0.01em;
+}
+.sf-funnel-desc {
+  margin: 0 0 12px 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #94a3b8;
+  max-width: 68ch;
+}
+.sf-funnel-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.sf-funnel-spec {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  color: #cbd5e1;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 6px;
+  padding: 3px 8px;
+}
+.sf-funnel-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+.sf-funnel-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #09090b !important;
+  text-decoration: none !important;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  border: 1px solid #f8fafc;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+.sf-funnel-btn:hover {
+  background: #e2e8f0;
+  transform: translateY(-1px);
+}
+.sf-funnel-hub-link {
+  font-size: 12px;
+  color: #94a3b8 !important;
+  text-decoration: none !important;
+}
+.sf-funnel-hub-link:hover {
+  color: #e2e8f0 !important;
+  text-decoration: underline !important;
+}
+/* Hub 3-Column Swiss Grid Suite */
+.sf-suite-section {
+  margin: 28px 0 32px;
+  background: #0a0d14;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 14px;
+  padding: 24px;
+}
+.sf-suite-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 16px;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+}
+.sf-suite-kicker {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #94a3b8;
+}
+.sf-suite-title {
+  margin: 4px 0 0 0;
+  font-size: 19px;
+  font-weight: 600;
+  color: #f8fafc;
+  letter-spacing: -0.015em;
+}
+.sf-suite-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.sf-suite-item {
+  background: #0f1420;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 10px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  transition: border-color 0.15s ease;
+}
+.sf-suite-item:hover {
+  border-color: var(--sf-accent, #38bdf8);
+}
+.sf-suite-tag {
+  display: inline-block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  color: var(--sf-accent, #38bdf8);
+  background: var(--sf-accent-soft, rgba(56, 189, 248, 0.12));
+  border: 1px solid var(--sf-accent-border, rgba(56, 189, 248, 0.3));
+  border-radius: 5px;
+  padding: 2px 7px;
+  margin-bottom: 10px;
+}
+.sf-suite-item h3 {
+  margin: 0 0 6px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #f8fafc;
+}
+.sf-suite-item p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #94a3b8;
+}
+.sf-suite-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 12px;
+  border-radius: 7px;
+  background: rgba(248, 250, 252, 0.06);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  color: #f8fafc !important;
+  text-decoration: none !important;
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.sf-suite-link:hover {
+  background: #f8fafc;
+  color: #09090b !important;
+  border-color: #f8fafc;
+}
+@media (max-width: 820px) {
+  .sf-funnel-card {
+    grid-template-columns: 1fr;
+  }
+  .sf-funnel-actions {
+    align-items: flex-start;
+  }
+  .sf-suite-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+<!-- END:SWISS_FUNNEL_STYLE -->
 </head>
 <body class="bg-dark text-slate-100 min-h-screen font-sans selection:bg-brand-500 selection:text-dark antialiased flex flex-col justify-between">
 
-    <!-- Top CTA Banner -->
-    <div class="bg-gradient-to-r from-emerald-950 via-slate-900 to-emerald-950 border-b border-brand-500/20 py-2.5 px-4 text-center text-xs sm:text-sm">
-        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2">
-            <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-brand-500/10 text-brand-400 border border-brand-500/20">
-                PRO TOOLKIT
-            </span>
-            <span class="text-slate-300">Scale your AI startup safely: Get the complete production architecture blueprint.</span>
-            <a href="https://gumroad.com/l/ai-saas-toolkit-2026" target="_blank" rel="noopener noreferrer" class="font-bold text-brand-400 hover:underline inline-flex items-center gap-1">
-                Get AI SaaS Toolkit 2026 <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-            </a>
-        </div>
-    </div>
-
-    <!-- Main Content Area -->
+<!-- Main Content Area -->
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full flex-grow">
         
         <!-- Header -->
@@ -282,27 +489,26 @@
 
     </main>
 
-    <!-- Clean CTA Footer Banner -->
-    <footer class="mt-16 bg-dark-surface border-t border-dark-border py-12 px-4">
-        <div class="max-w-4xl mx-auto text-center space-y-6">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-400 text-xs font-semibold">
-                <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Production Ready Architecture
-            </div>
-            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
-                Building an AI Agent SaaS in 2026?
-            </h2>
-            <p class="text-sm sm:text-base text-slate-400 max-w-2xl mx-auto">
-                Stop guessing LLM token usage and rate-limiting thresholds. Download the complete AI SaaS Toolkit with ready-to-deploy Next.js boilerplates, token streaming optimizers, and automated billing meters.
-            </p>
-            <div>
-                <a href="https://gumroad.com/l/ai-saas-toolkit-2026" target="_blank" rel="noopener noreferrer" 
-                    class="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-brand-500 hover:bg-brand-600 text-dark font-bold text-sm sm:text-base transition shadow-lg shadow-brand-500/20">
-                    Get AI SaaS Toolkit 2026 ($49) <i data-lucide="external-link" class="w-4 h-4"></i>
-                </a>
-            </div>
-            <p class="text-xs text-slate-500 pt-4">
-                © 2026 AI SaaS FinOps Tools. All rights reserved. Built for elite indie hackers.
-            </p>
+    <!-- BEGIN:SWISS_FUNNEL_CARD -->
+<aside class="sf-funnel-wrap" aria-label="Recommended local-first software" data-funnel-product="catalogcleanse">
+  <div class="sf-funnel-card" style="--sf-accent:#10b981;">
+    <div>
+      <div class="sf-funnel-eyebrow"><span class="sf-funnel-dot"></span>LOCAL-FIRST DATA UTILITY · E-COMMERCE & CSV</div>
+      <h2 class="sf-funnel-title">CatalogCleanse — Browser-Local Shopify & Matrixify CSV Preflight</h2>
+      <p class="sf-funnel-desc">Catch broken variant matrices, duplicate handles, UTF-8/BOM corruption, and silent column drops strictly inside your browser before importing to Shopify.</p>
+      <div class="sf-funnel-specs"><span class="sf-funnel-spec">Free Preflight Validator</span><span class="sf-funnel-spec">100% Browser-Local</span><span class="sf-funnel-spec">Matrixify Compatible</span></div>
+    </div>
+    <div class="sf-funnel-actions">
+      <a class="sf-funnel-btn" href="https://catalogcleanse.com" target="_blank" rel="noopener noreferrer">Open CatalogCleanse ↗</a>
+      <a class="sf-funnel-hub-link" href="../index.html">← All 20 Free Browser Utilities</a>
+    </div>
+  </div>
+</aside>
+<!-- END:SWISS_FUNNEL_CARD -->
+    <footer class="mt-8 border-t border-dark-border py-6 px-4 text-center text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+            <span>&copy; 2026 Free Developer Micro-Tools Suite · 100% Client-Side Execution</span>
+            <a href="../index.html" class="hover:text-slate-300 transition">All 20 Free Developer Tools</a>
         </div>
     </footer>
 
